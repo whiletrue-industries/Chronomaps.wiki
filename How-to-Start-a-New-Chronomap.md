@@ -31,7 +31,7 @@ At this point Chronomaps is invite only. For any questions email us at mushon at
   - Click the `Use this template` button
 - It would appear as the last `New Chronomap` at the bottom of the sidebar
   - Click the menu next to the name Rename  as `YOUR NAME's Chronomap` (For example: `Shalev Moran's Chronomap`)
-- Fill [this short form](https://manage.chronomaps.net/form/5Q9sOc5mv1NM6VWZ0-lPV9Kb4kVGzfPmEgegXy006-s)
+- Fill [this short form](https://manage.chronomaps.net/form/bfzZZhUGHjn2UZT1N42XH9NeD_MGxnSmbhxgOy4l9AI)
   - Your database ID can be found in the sidebar menu in brackets (For example `Shalev Moran's Chronomap (17)`)
 - As soon as your timeline is published, it will appear on the main [Rashomon of Used Futures page](https://www.chronomaps.net/18/)
 
