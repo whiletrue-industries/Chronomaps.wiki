@@ -12,7 +12,7 @@ The currently supported media types are:
 
 Each fragment is mapped geographically and temporally and appears both on the timeline on and the map. Each fragment serves as a situated peeping hole to a past or a future, both history and fiction based.
 
-Chronomaps are based on a 2021 Speculative Tourism project by Mushon Zer-Aviv and Shalev Moran titled Sea Change. That project was developed by Adam Kariv with additional design work by Guy Saggee. The latest iteration was developed to support new Speculative Tourism projects and the Rashomon of Used Futures project developed in the 2023-2024 Designing Futures class at Shenkar taught by Mushon Zer-Aviv
+Chronomaps are based on a 2021 Speculative Tourism project by Mushon Zer-Aviv and Shalev Moran titled Sea Change. That project was developed by Adam Kariv with additional design work by Guy Saggee. The latest iteration was developed to support new Speculative Tourism projects and the Rashomon of Used Futures project developed in the 2023-2024 Futures Design class at Shenkar taught by Mushon Zer-Aviv
 
 At this point Chronomaps is invite only. For any questions email us at mushon at shual.com
 
