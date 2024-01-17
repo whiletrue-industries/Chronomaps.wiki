@@ -35,7 +35,7 @@ At this point Chronomaps is invite only. For any questions email us at mushon at
   - Your database ID can be found in the sidebar menu in brackets (For example `Shalev Moran's Chronomap (17)`)
 - As soon as your timeline is published, it will appear on the main [Rashomon of Used Futures page](https://www.chronomaps.net/14/)
 
-## 3. Basic setup your chronomap
+## 3. Basic setup of your chronomap
 - Open the `Authors` table in your database
   - Change `Your Name` to your real name as it would appear online
 - Open the `Settings` table in your database and edit these fields first:
@@ -52,4 +52,23 @@ At this point Chronomaps is invite only. For any questions email us at mushon at
   - Other settings are optional and are described in the table itself
 
 ## 4. Add a new fragment to the chronomap
-  - 
+  - Open your chronomap (you can probably [find it here](https://www.chronomaps.net/14/))
+  - Click the `+` button
+  - Follow the instructions from there
+
+## 5. Edit and publish existing fragments
+  - Open your database on the `Content` tab
+  - Identify your latest fragment
+  - Feel free to edit any of the fields as you see fit
+  - Switch the `Status` of the fragment from `Pending` to `Published`
+  - Congratulations, your fragment is now live on your chronomap
+  - Repeat steps 4+5 to add more fragments
+
+## 6. Approve or reject fragment contributions
+  - Any visitor can contribute to your chronomap
+  - Their contributions will not appear before you approve them like you approved your own
+  - You can find the new contributions in the `Content` tab
+  - If you choose to publish a contribution copy the name and email of the contributor and add them to the `Authors` tab as `Contributor`
+  - In the `Content` tab switch the `Authors` from `I'm a new author` to the contributor's name
+  - Switch the `Status` of the fragment from `Pending` to `Published`
+  - Done.
