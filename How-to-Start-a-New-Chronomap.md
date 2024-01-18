@@ -59,6 +59,7 @@ At this point Chronomaps is invite only. For any questions email us at mushon at
 
 ## 5. Edit and publish existing fragments
   - Open your database on the `Content` tab
+  - Make sure you're in the `Grid` view (and not the `New Entry` view)
   - Identify your latest fragment
   - Feel free to edit any of the fields as you see fit
   - Switch the `Status` of the fragment from `Pending` to `Published`
