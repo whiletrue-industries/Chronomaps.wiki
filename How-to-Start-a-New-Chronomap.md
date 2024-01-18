@@ -48,7 +48,8 @@ At this point Chronomaps is invite only. For any questions email us at mushon at
     - Switch the view from `Grid` to `New Entry`
     - Click the `Share Form` button
     - Copy the link
-    - Paste it in the `New_Entry_Form` field
+    - Go back to the `Settings` tab
+    - Paste the link as a new value for the `New_Entry_Form` field
   - Other settings are optional and are described in the table itself
 
 ## 4. Add a new fragment to the chronomap
