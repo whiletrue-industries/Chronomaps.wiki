@@ -31,9 +31,9 @@ At this point Chronomaps is invite only. For any questions email us at mushon at
   - Click the `Use this template` button
 - It would appear as the last `New Chronomap` at the bottom of the sidebar
   - Click the menu next to the name Rename  as `YOUR NAME's Chronomap` (For example: `Shalev Moran's Chronomap`)
-- Fill [this short form](https://manage.chronomaps.net/form/bfzZZhUGHjn2UZT1N42XH9NeD_MGxnSmbhxgOy4l9AI)
+- Fill [this short form](https://manage.chronomaps.net/form/NTQ80L3-K9eOxXKMOCHmAxmnIcFMeEqTSuqPhtz1KY8)
   - Your database ID can be found in the sidebar menu in brackets (For example `Shalev Moran's Chronomap (17)`)
-- As soon as your timeline is published, it will appear on the main [Rashomon of Used Futures page](https://www.chronomaps.net/18/)
+- As soon as your timeline is published, it will appear on the main [Rashomon of Used Futures page](https://www.chronomaps.net/44/)
 
 ## 3. Basic setup of your chronomap
 - Open the `Authors` table in your database
@@ -53,7 +53,7 @@ At this point Chronomaps is invite only. For any questions email us at mushon at
   - Other settings are optional and are described in the table itself
 
 ## 4. Add a new fragment to the chronomap
-  - Open your chronomap (you can probably [find it here](https://www.chronomaps.net/18/))
+  - Open your chronomap (you can probably [find it here](https://www.chronomaps.net/44/))
   - Click the `+` button
   - Follow the instructions from there
 
